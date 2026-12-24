@@ -100,7 +100,7 @@ Need a production voice layer for a business product?
 
 ## About Miguel
 
-**Miguel Granados** — AI Development Technician & Full Stack Engineer · Turin, Italy  
+**Miguel Granados** — AI Development Technician & Full Stack Engineer · Italy  
 
 - Founder of **[Ulamander](https://ulamander.com)**
 - Azure · Sentinel · Defender · Fortinet NSE · GitHub Advanced Security
